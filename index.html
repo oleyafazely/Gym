@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap JavaScript Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <title>GYM</title>
+    <style>
+           
+        .carousel-item {
+            height: 100vh;
+            min-height: 500px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .carousel-item::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.5);
+        }
+
+        .carousel-caption {
+            bottom: 50%;
+            transform: translateY(50%);
+            z-index: 2;
+        }
+
+        .carousel-caption h1 {
+            font-size: 4rem;
+            font-weight: bold;
+        }
+
+        .carousel-caption p {
+            font-size: 1.2rem;
+            margin: 20px 0;
+        }
+
+        @media (max-width:768px) {
+            .carousel-caption h1 {
+                font-size: 2.5rem;
+            }
+
+            .carousel-caption p {
+                font-size: 1rem;
+            }
+        }
+
+        /* navbar */
+
+        .navbar{
+    background:#0d6efd;
+    padding:15px 0;
+    box-shadow:0 3px 10px rgba(0,0,0,.2);
+}
+
+.navbar-brand img{
+    height:50px;
+}
+
+.navbar-nav{
+    margin:0 auto;
+}
+
+.navbar-nav .nav-link{
+    color:#fff !important;
+    margin:0 15px;
+    font-size:18px;
+}
+
+.navbar-nav .nav-link:hover{
+    color:#ffd700 !important;
+}
+
+.logo{
+    font-size: 30px;
+    font-family:Algerian;
+}
+img{
+    object-fit: cover;
+    
+}
+
+/* price */
+.pricing-section{
+    background:url("./img/4.jpg") center center/cover no-repeat;
+    position:relative;
+    padding:100px 0;
+}
+
+.pricing-section::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.70);
+}
+
+.pricing-section .container{
+    position:relative;
+    z-index:2;
+}
+
+.price-card{
+    background:#252525;
+    color:#ddd;
+    text-align:center;
+    transition:.4s;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.4);
+}
+
+.price-card:hover{
+    transform:translateY(-10px);
+}
+
+.price-card.active{
+    transform:translateY(-20px);
+    border:2px solid rgba(255, 0, 0, 0.458);
+}
+
+.plan-name{
+    background:#333;
+    color:#fff;
+    padding:18px;
+    font-size:30px;
+}
+
+.price{
+    padding:30px;
+    background:#1f1f1f;
+}
+
+.price h1{
+    color:#fff;
+    font-size:65px;
+    font-weight:bold;
+}
+
+.price span{
+    color:rgba(255, 0, 0, 0.458);
+    font-size:22px;
+}
+
+.price-card ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+
+.price-card ul li{
+    padding:22px;
+    border-bottom:1px solid #3b3b3b;
+    font-size:20px;
+    background:#2c2c2c;
+}
+
+.price-card ul li:nth-child(even){
+    background:#262626;
+}
+
+.price-card strong{
+    color:#fff;
+}
+
+.price-card .btn{
+    border-radius:0;
+    padding:15px;
+    font-size:22px;
+}
+
+@media(max-width:992px){
+
+    .price-card.active{
+        transform:none;
+    }
+
+    .price-card{
+        margin-bottom:30px;
+    }
+
+}
+
+    .testimonial-section{
+    background:rgba(255, 0, 0, 0.664);
+    
+}
+
+.carousel-item{
+    height:100px;
+}
+
+.testimonial-content{
+    height:220px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    width:80%;
+    margin:auto;
+    text-align:center;
+    color:#fff;
+}
+
+.testimonial-content h2{
+    font-size:26px;
+    font-weight:700;
+    line-height:1.5;
+    
+}
+
+.testimonial-content h5{
+    font-size:20px;
+    font-weight:400;
+    margin-bottom:20px;
+}
+
+.carousel-indicators{
+    bottom:10px;
+}
+
+.carousel-indicators button{
+    width:10px !important;
+    height:10px !important;
+    border-radius:50%;
+}
+
+@media(max-width:768px){
+
+.testimonial-content{
+    width:90%;
+}
+
+.testimonial-content h2{
+    font-size:20px;
+}
+
+.testimonial-content h5{
+    font-size:16px;
+}
+
+
+
+}
+
+.icon{
+    border-radius: 100%; padding: 20px; border: 1px solid white;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+    </style>
+</head>
+<body class="bg-dark text-light">
+  
+    
+<div id="heroSlider" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+    <!-- Indicators -->
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="2"></button>
+    </div>
+
+    <!-- Slides -->
+    <div id="home" class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active"
+            style="background-image:url('./img/1.jpg');">
+
+            <div class="carousel-caption text-center">
+                <h1>Welcome to Our <span class="text-danger">GYM</span></h1>
+                <p>Build strenght , improve health , and reach your goals</p>
+                <a href="#" class="btn btn-danger btn-lg">Learn More</a>
+            </div>
+
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item"
+            style="background-image:url('./img/2.jpg');">
+
+            <div class="carousel-caption text-center">
+                <h1><span class="text-danger">WOMEN</span> & <span class="text-danger">MEN</span></h1>
+                <p>Build strenght , improve health , and reach your goals</p>
+                <a href="#" class="btn btn-danger btn-lg">Our Services</a>
+            </div>
+
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item"
+            style="background-image:url('./img/3.jpg');">
+
+            <div class="carousel-caption text-center">
+                <h1 class="text-danger">TRAIN HARD</h1>
+                <p>Build strenght , improve health , and reach your goals</p>
+                <a href="#" class="btn btn-danger btn-lg">Get Started</a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroSlider" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#heroSlider" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+
+</div>
+
+<!-- Fullscreen Slideshow -->
+<div id="heroSlider" class="carousel slide" data-bs-ride="carousel">
+    <!-- Your carousel slides here -->
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top bg-dark">
+    <div class="container">
+
+        <a class="navbar-brand" href="#" type="logo">
+            <span class="logo text-danger">G</span>ym
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+                 <li class="nav-item">
+                    <a class="nav-link" href="#price">price</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#services">Services</a>
+                </li>
+
+               
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+                 <li class="nav-item">
+                    <a class="nav-link" href="#blog">blog</a>
+                </li>
+            </ul>
+
+        </div>
+
+    </div>
+</nav>
+
+
+
+<!-- body -->
+
+<div id="about" class="container">
+    <div class="text-center my-5">
+        <h1 class="my-4">We are olygym</h1> <hr style="color: red; width: 10%;  margin: auto; margin-bottom: 40px;">
+        <p>Advocates of public and hybrid clouds claim that cloud computing allows <br> companies to avoid or minimize up-front IT infrastructure costs.</p>
+    </div>
+    <div class="row">
+        <div class="col-lg-4 col-md-4 col-12">
+            
+                <img width="100%"  class="img-fluid" src="./img/6.jpg" alt="">
+            
+            
+                <h1>High Performance</h1>
+                <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo.</p>
+            
+        </div>
+
+         <div class="col-lg-4 col-md-4 col-12">
+            <div>
+                <img width="100%" class="img-fluid" src="./img/4.jpg" alt="">
+            </div>
+            <div>
+                <h1>High Performance</h1>
+                <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo.</p>
+            </div>
+        </div>
+
+         <div class="col-lg-4 col-md-4 col-12">
+            <div>
+                <img width="100%"  class="img-fluid" src="./img/5.jpg" alt="">
+            </div>
+            <div>
+                <h1>High Performance</h1>
+                <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo.</p>
+            </div>
+        </div>
+
+
+    </div>
+</div>
+
+<!-- price -->
+
+<section id="price" class="pricing-section py-5">
+
+    <div class="container">
+
+        <div class="row g-4 justify-content-center">
+
+            <!-- Free -->
+            <div class="col-lg col-md-6">
+                <div class="price-card">
+
+                    <div class="plan-name">Free</div>
+
+                    <div class="price">
+                        <h1>$0</h1>
+                        <span>/month</span>
+                    </div>
+
+                    <ul>
+                        <li><strong>Quad Core</strong> Processor</li>
+                        <li><strong>10GB</strong> Hardisk</li>
+                        <li><strong>8GB</strong> Ram</li>
+                        <li><strong>Admin</strong> Area</li>
+                        <li><strong>Unlimited</strong> Mail</li>
+                        <li><strong>24/7</strong> Free Support</li>
+                    </ul>
+
+                    <a href="#" class="btn btn-danger w-100">Order Now</a>
+
+                </div>
+            </div>
+
+            <!-- Basic -->
+            <div class="col-lg col-md-6">
+                <div class="price-card">
+
+                    <div class="plan-name">Basic</div>
+
+                    <div class="price">
+                        <h1>$29</h1>
+                        <span>/month</span>
+                    </div>
+
+                    <ul>
+                        <li><strong>Quad Core</strong> Processor</li>
+                        <li><strong>10GB</strong> Hardisk</li>
+                        <li><strong>8GB</strong> Ram</li>
+                        <li><strong>Admin</strong> Area</li>
+                        <li><strong>Unlimited</strong> Mail</li>
+                        <li><strong>24/7</strong> Free Support</li>
+                    </ul>
+
+                    <a href="#" class="btn btn-danger w-100">Order Now</a>
+
+                </div>
+            </div>
+
+            <!-- Silver -->
+            <div class="col-lg col-md-6">
+                <div class="price-card active">
+
+                    <div class="plan-name">Silver</div>
+
+                    <div class="price">
+                        <h1>$59</h1>
+                        <span>/month</span>
+                    </div>
+
+                    <ul>
+                        <li><strong>Quad Core</strong> Processor</li>
+                        <li><strong>10GB</strong> Hardisk</li>
+                        <li><strong>8GB</strong> Ram</li>
+                        <li><strong>Admin</strong> Area</li>
+                        <li><strong>Unlimited</strong> Mail</li>
+                        <li><strong>24/7</strong> Free Support</li>
+                    </ul>
+
+                    <a href="#" class="btn btn-danger w-100">Order Now</a>
+
+                </div>
+            </div>
+
+            <!-- Gold -->
+            <div class="col-lg col-md-6">
+                <div class="price-card">
+
+                    <div class="plan-name">Gold</div>
+
+                    <div class="price">
+                        <h1>$99</h1>
+                        <span>/month</span>
+                    </div>
+
+                    <ul>
+                        <li><strong>Quad Core</strong> Processor</li>
+                        <li><strong>10GB</strong> Hardisk</li>
+                        <li><strong>8GB</strong> Ram</li>
+                        <li><strong>Admin</strong> Area</li>
+                        <li><strong>Unlimited</strong> Mail</li>
+                        <li><strong>24/7</strong> Free Support</li>
+                    </ul>
+
+                    <a href="#" class="btn btn-danger w-100">Order Now</a>
+
+                </div>
+            </div>
+
+            <!-- Platinum -->
+            <div class="col-lg col-md-6">
+                <div class="price-card">
+
+                    <div class="plan-name">Platinum</div>
+
+                    <div class="price">
+                        <h1>$199</h1>
+                        <span>/month</span>
+                    </div>
+
+                    <ul>
+                        <li><strong>Quad Core</strong> Processor</li>
+                        <li><strong>10GB</strong> Hardisk</li>
+                        <li><strong>8GB</strong> Ram</li>
+                        <li><strong>Admin</strong> Area</li>
+                        <li><strong>Unlimited</strong> Mail</li>
+                        <li><strong>24/7</strong> Free Support</li>
+                    </ul>
+
+                    <a href="#" class="btn btn-danger w-100">Order Now</a>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="container my-5">
+    <div class=" text-center">
+        <h1 >ALL PLANS INCLUDE </h1>
+    </div>
+    <div class="row g-4">
+         <div class="col-12 col-md-6 col-lg-6">
+      <div class="d-flex align-items-center bg-dark  p-3 rounded shadow-lg h-100">
+
+        <img src="./img/7.jpg"
+             class="rounded-circle me-3"
+             width="80" height="80">
+
+        <div>
+          <h5 class="mb-1">Reliable Hardware</h5>
+            <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores</p>
+         
+
+          
+        </div>
+
+      </div>
+    </div>
+
+
+     <div class="col-12 col-md-6 col-lg-6">
+      <div class="d-flex align-items-center bg-dark p-3 rounded shadow-lg h-100">
+
+        <img src="./img/8.jpg"
+             class="rounded-circle me-3"
+             width="80" height="80">
+
+        <div>
+          <h5 class="mb-1">Reliable Hardware</h5>
+
+        <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores</p>
+
+          
+        </div>
+
+      </div>
+    </div>
+
+
+     <div class="col-12 col-md-6 col-lg-6">
+      <div class="d-flex align-items-center bg-dark p-3 rounded shadow-lg h-100">
+
+        <img src="./img/9.jpg"
+             class="rounded-circle me-3"
+             width="80" height="80">
+
+        <div>
+          <h5 class="mb-1">Reliable Hardware</h5>
+
+         <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores</p>
+        </div>
+
+      </div>
+    </div>
+
+
+     <div class="col-12 col-md-6 col-lg-6">
+      <div class="d-flex align-items-center bg-dark p-3 rounded shadow-lg h-100">
+
+        <img src="./img/10.jpg"
+             class="rounded-circle me-3"
+             width="80" height="80">
+
+        <div>
+          <h5 class="mb-1">Reliable Hardware</h5>
+
+          <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores</p>
+        </div>
+
+      </div>
+    </div>
+
+
+    <div class="col-12 col-md-6 col-lg-6">
+      <div class="d-flex align-items-center bg-dark p-3 rounded shadow-lg h-100">
+
+        <img src="./img/11.jpg"
+             class="rounded-circle me-3"
+             width="80" height="80">
+
+        <div>
+          <h5 class="mb-1">Reliable Hardware</h5>
+
+          <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores</p>
+        </div>
+
+      </div>
+    </div>
+
+
+    <div class="col-12 col-md-6 col-lg-6">
+      <div class="d-flex align-items-center bg-dark p-3 rounded shadow-lg h-100">
+
+        <img src="./img/13.jpg"
+             class="rounded-circle me-3"
+             width="80" height="80">
+
+        <div>
+          <h5 class="mb-1">Reliable Hardware</h5>
+
+          <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores</p>
+        </div>
+
+      </div>
+    </div>
+
+    
+    </div>
+</section>
+
+<!-- slide -->
+ <section class="testimonial-section">
+
+    <div id="testimonialSlider" class="carousel slide" data-bs-ride="carousel">
+
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#testimonialSlider" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#testimonialSlider" data-bs-slide-to="1"></button>
+        </div>
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <div class="testimonial-content">
+                    <h2>"Fantastic... and thanks for the help, really, I really appreciate the service and concern."</h2>
+                    <h5>Enigma</h5>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <div class="testimonial-content">
+                    <h2>"Excellent customer support and amazing quality. Highly recommended!"</h2>
+                    <h5>John Smith</h5>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- services -->
+
+<section id="services" class="container my-5">
+    <div class=" text-center">
+        <h1 >OUR SERVICES </h1>
+         <hr style="color: red; width: 10%;  margin: auto; margin-bottom: 40px;">
+        <p>Advocates of public and hybrid clouds claim that cloud computing allows <br> companies to avoid or minimize up-front IT infrastructure costs.</p>
+    </div>
+    </div>
+    <div class="row g-4">
+         <div class="col-12 col-md-6 col-lg-6">
+      <div class="d-flex align-items-center bg-dark  p-3 rounded shadow-lg h-100">
+
+        <i class="fa-solid fa-bars mx-4 icon" 
+             ></i>
+
+        <div>
+          <h5 class="mb-1">Reliable Hardware</h5>
+            <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores</p>
+         
+
+          
+        </div>
+
+      </div>
+    </div>
+
+
+     <div class="col-12 col-md-6 col-lg-6">
+      <div class="d-flex align-items-center bg-dark p-3 rounded shadow-lg h-100">
+
+        <i class="fa-solid fa-gear mx-4 icon"></i>
+
+        <div>
+          <h5 class="mb-1">Reliable Hardware</h5>
+
+        <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores</p>
+
+          
+        </div>
+
+      </div>
+    </div>
+
+
+     <div class="col-12 col-md-6 col-lg-6">
+      <div class="d-flex align-items-center bg-dark p-3 rounded shadow-lg h-100">
+
+        <i class="fa-solid fa-desktop  mx-4 icon"></i>
+
+        <div>
+          <h5 class="mb-1">Reliable Hardware</h5>
+
+         <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores</p>
+        </div>
+
+      </div>
+    </div>
+
+
+     <div class="col-12 col-md-6 col-lg-6">
+      <div class="d-flex align-items-center bg-dark p-3 rounded shadow-lg h-100">
+
+        <i class="fa-solid fa-cloud mx-4 icon"></i>
+
+        <div>
+          <h5 class="mb-1">Reliable Hardware</h5>
+
+          <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores</p>
+        </div>
+
+      </div>
+    </div>
+
+
+    <div class="col-12 col-md-6 col-lg-6">
+      <div class="d-flex align-items-center bg-dark p-3 rounded shadow-lg h-100">
+
+        <i class="fa-solid fa-arrows-rotate mx-4 icon"></i>
+
+        <div>
+          <h5 class="mb-1">Reliable Hardware</h5>
+
+          <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores</p>
+        </div>
+
+      </div>
+    </div>
+
+
+    <div class="col-12 col-md-6 col-lg-6">
+      <div class="d-flex align-items-center bg-dark p-3 rounded shadow-lg h-100">
+
+        <i class="fa-solid fa-mobile circle mx-4 icon"></i>
+
+        <div>
+          <h5 class="mb-1">Reliable Hardware</h5>
+
+          <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores</p>
+        </div>
+
+      </div>
+    </div>
+
+    
+    </div>
+</section>
+
+<section class="pricing-section">
+    <div class="container">
+        <h1 class="text-center my-5">WHY LIKE US</h1>
+        <div class="row g-4">
+            <div class="col-md-4 col-lg-4 col-12 d-flex">
+                <div >
+                    <i class="fa-solid fa-check mx-4 fa-3x text-danger"></i>
+                </div>
+                <div>
+                    <h3>Reliable Hardware</h3><br>
+                    <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.</p>
+                </div>
+            </div>
+
+              <div class="col-md-4 col-lg-4 col-12 d-flex">
+                <div >
+                    <i class="fa-solid fa-check mx-4 fa-3x text-danger"></i>
+                </div>
+                <div>
+                    <h3>Reliable Hardware</h3><br>
+                    <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.</p>
+                </div>
+            </div>
+
+              <div class="col-md-4 col-lg-4 col-12 d-flex">
+                <div >
+                    <i class="fa-solid fa-check mx-4 fa-3x text-danger"></i>
+                </div>
+                <div>
+                    <h3>Reliable Hardware</h3><br>
+                    <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.</p>
+                </div>
+            </div>
+
+              <div class="col-md-4 col-lg-4 col-12 d-flex">
+                <div >
+                    <i class="fa-solid fa-check mx-4 fa-3x text-danger"></i>
+                </div>
+                <div>
+                    <h3>Reliable Hardware</h3><br>
+                    <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.</p>
+                </div>
+            </div>
+
+
+              <div class="col-md-4 col-lg-4 col-12 d-flex">
+                <div >
+                    <i class="fa-solid fa-check mx-4 fa-3x text-danger"></i>
+                </div>
+                <div>
+                    <h3>Reliable Hardware</h3><br>
+                    <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.</p>
+                </div>
+            </div>
+
+              <div class="col-md-4 col-lg-4 col-12 d-flex">
+                <div >
+                    <i class="fa-solid fa-check mx-4 fa-3x text-danger"></i>
+                </div>
+                <div>
+                    <h3>Reliable Hardware</h3><br>
+                    <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.</p>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+</section>
+
+<section class="container my-5">
+    <div class="text-center my-5">
+        <h1>WHAT THEY SAY</h1>
+        <p>Advocates of public and hybrid clouds claim that cloud computing allows <br> companies to avoid or minimize up-front IT infrastructure costs.</p>
+    </div>
+    <div class="row g-4 ">
+         <div class="col-12 col-md-6 col-lg-6">
+      <div class="d-flex align-items-center bg-dark p-3 rounded shadow-lg h-100">
+        <img src="./img/22.jpg"
+             class="rounded-circle me-3"
+             width="80" height="80">
+        <div>
+          <!-- stars -->
+          <div class="text-warning mb-2">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+          </div>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+          <h4>Johnnie Ritzel</h4>
+        </div>
+      </div>
+    </div>
+
+       <div class="col-12 col-md-6 col-lg-6">
+      <div class="d-flex align-items-center bg-dark p-3 rounded shadow-lg h-100">
+        <img src="./img/05.jpg"
+             class="rounded-circle me-3"
+             width="80" height="80">
+        <div>
+          <!-- stars -->
+          <div class="text-warning mb-2">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+          </div>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+          <h4>Johnnie Ritzel</h4>
+        </div>
+      </div>
+    </div>
+
+       <div class="col-12 col-md-6 col-lg-6">
+      <div class="d-flex align-items-center bg-dark p-3 rounded shadow-lg h-100">
+        <img src="./img/25.jpg"
+             class="rounded-circle me-3"
+             width="80" height="80">
+        <div>
+          <!-- stars -->
+          <div class="text-warning mb-2">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+          </div>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+          <h4>Johnnie Ritzel</h4>
+        </div>
+      </div>
+    </div>
+
+       <div class="col-12 col-md-6 col-lg-6">
+      <div class="d-flex align-items-center bg-dark  p-3 rounded shadow-lg h-100">
+        <img src="./img/56.jpg"
+             class="rounded-circle me-3"
+             width="80" height="80">
+        <div>
+          <!-- stars -->
+          <div class="text-warning mb-2">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+          </div>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+          <h4>Johnnie Ritzel</h4>
+        </div>
+      </div>
+    </div>
+
+
+    </div>
+</section>
+
+<!-- contact -->
+
+    <div id="contact" class="pricing-section" >
+         <section class="container">
+    <div class="row ">
+        <div class="col-lg-6 col-sm-12 ">
+            <div >
+                <input type="text" placeholder="Name" class="form-control "><br>
+            </div>
+            <div>
+                <input type="email" placeholder="Email" class="form-control"><br>
+            </div>
+            <div>
+                <input type="text" placeholder="subject" class="form-control"><br>
+            </div>
+            <div>
+                <textarea name="" placeholder="your message" class="form-control" id=""></textarea><br>
+            </div>
+            <button class="btn btn-danger">submit</button><br>
+        </div>
+        <div class="col-lg-6 col-sm-12 ">
+            <div class="border d-flex p-2 ">
+                <div>
+                    <i class="fa-solid fa-location-crosshairs fa-2x mx-2"></i>
+                </div>
+                <div>
+                    <p class="my-1">100 Mainstreet Center, Sydney</p>
+                </div>
+            </div><br>
+
+            <div class="border d-flex p-2">
+                <div>
+                    <i class="fa-solid fa-mobile fa-2x mx-2"></i>
+                </div>
+                <div>
+                    <p class="my-1">100 Mainstreet Center, Sydney</p>
+                </div>
+            </div><br>
+
+            <div class="border d-flex p-2">
+                <div>
+                    <i class="fa-solid fa-envelope fa-2x mx-2"></i>
+                </div>
+                <div>
+                    <p class="my-1">100 Mainstreet Center, Sydney</p>
+                </div>
+            </div><br>
+
+             <div class="border d-flex p-2">
+                <div>
+                   <i class="fa-solid fa-globe fa-2x mx-2"></i>
+                </div>
+                <div>
+                    <p class="my-1">100 Mainstreet Center, Sydney</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+ </section>
+    </div>
+
+    <!-- blog -->
+
+    <section id="blog" class="container">
+        <div class="row">
+
+            <div class="col-lg-4 col-sm-12">
+                <h3><span class="logo text-danger " style="font-size: 50px;">G</span>ym</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati corrupti quidem quam, dicta laudantium eius. Ipsam excepturi earum corrupti ipsa dolorum? Dolorem sunt quos corrupti vel animi modi deleniti vitae.</p>
+            </div>
+            <div class="col-lg-2 col-sm-6 my-3">
+                <h3>hosting</h3>
+                <a href="">web</a><br>
+                <a href="">web</a><br>
+                <a href="">web</a><br>
+                <a href="">web</a><br>
+            </div>
+            <div class="col-lg-2 col-sm-6 my-3">
+                <h3>company</h3>
+                <a href="">home </a><br>
+                <a href="">about </a><br>
+                <a href="">pricing </a><br>
+                <a href="">services </a><br>
+                <a href="">contact</a><br>
+                <a href="">blog </a><br>
+            </div>
+            <div class="col-lg-4 col-sm-12 my-3">
+                <h3>newsletter</h3>
+                <p>Signup for our newsletter to get the latest news in your inbox</p>
+                <input type="search"> <br><br>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-square-twitter"></i>
+                <i class="fa-brands fa-linkedin"></i>
+                <i class="fa-brands fa-square-pinterest"></i>
+            </div>
+        </div>
+    </section>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
